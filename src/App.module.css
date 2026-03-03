@@ -1,0 +1,26 @@
+.calc {
+	width: 300px;
+	margin: 50px auto;
+}
+
+.screen {
+	background: lightgray;
+	padding: 10px;
+	margin-bottom: 20px;
+	text-align: right;
+	font-size: 24px;
+}
+
+.result {
+	color: green;
+}
+
+.buttons {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 5px;
+}
+
+button {
+	padding: 10px;
+}
